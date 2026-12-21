@@ -1,0 +1,26 @@
+# AI Fake News & Deepfake-Text Detector with Explanation
+# Verified on Python 3.14 (compatible with Python 3.10+)
+
+# Core data & scientific computing
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.18.0
+joblib==1.6.0
+
+# Machine Learning & NLP
+scikit-learn==1.9.1
+nltk==3.10.4
+lime==0.2.0.1
+
+# Web App & Visualizations
+streamlit==1.68.0
+plotly==7.2.0
+matplotlib==3.10.8
+seaborn==0.13.2
+pillow==13.0.0
+
+# PDF Report Generation
+reportlab==5.1.3
+
+# Note: If installing on a slow connection where lime's optional image dependency
+# (scikit-image) times out, run: pip install lime==0.2.0.1 --no-deps
